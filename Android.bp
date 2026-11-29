@@ -15644,7 +15644,7 @@ cc_prebuilt_binary {
             shared_libs: [
                 "vendor.dolby.dvs-V1-ndk",
                 "libbinder_ndk",
-                "libdolbyottcameracontrol",
+                "libdolbyottcameracontrol_odm",
                 "libsensorndkbridge",
                 "liblog",
                 "libutils",
