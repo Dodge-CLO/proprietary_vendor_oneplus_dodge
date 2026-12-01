@@ -6,7 +6,7 @@ LOCAL_PATH := $(call my-dir)
 
 ifeq ($(TARGET_DEVICE),dodge)
 
-$(call add-radio-file-sha1-checked,radio/abl.img,7c1f0937f02b2fb204f0dadff6b6d76437d0a144)
+$(call add-radio-file-sha1-checked,radio/abl.img,3138cc8c7aa0fc67611e3394f2d3f7f455f80bdb)
 $(call add-radio-file-sha1-checked,radio/aop.img,661a1c21524a8a74060cf0a2f4b3bf9f91a0c179)
 $(call add-radio-file-sha1-checked,radio/aop_config.img,2bee149dec35a870dd0b9fa04fbb5fb84148a346)
 $(call add-radio-file-sha1-checked,radio/bluetooth.img,9d868d43654fee9fdf7ab1783a8cabd5e1fbd45e)
@@ -14,7 +14,7 @@ $(call add-radio-file-sha1-checked,radio/cpucp.img,181c887d9fb5d7ea47311ee327b69
 $(call add-radio-file-sha1-checked,radio/cpucp_dtb.img,163b5dcb513a27b6d53002ba1b0772c90c32abff)
 $(call add-radio-file-sha1-checked,radio/devcfg.img,5c2f9993a507b47a5a5669403fb1f2ca41f8144f)
 $(call add-radio-file-sha1-checked,radio/dsp.img,254db761b8ed878fbb0b2ff930858975c9e07c90)
-$(call add-radio-file-sha1-checked,radio/engineering_cdt.img,49e09762e0dc2c00a71ab63f159733e0266f355f)
+$(call add-radio-file-sha1-checked,radio/engineering_cdt.img,5fd35936eb85798f17244e357f4051c102e7f9a7)
 $(call add-radio-file-sha1-checked,radio/featenabler.img,deb6c8218de0a9b742c1f016d0d45a1e8cfcbd98)
 $(call add-radio-file-sha1-checked,radio/hyp.img,ade8a49f01e108af559dabe93857441c1be51450)
 $(call add-radio-file-sha1-checked,radio/imagefv.img,866d0f5a0d3b0f9f216d0131ea8385c8ed51fc19)
